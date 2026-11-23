@@ -1,0 +1,41 @@
+configVersion: 1.0.0
+componentName: drv_usart
+coreVersion: 5.9.0
+device: SAMA7G54
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: drv_usart
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.17.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: drv_usart
+          x: '497'
+          y: '182'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    DRV_USART_BUFFER_POOL_SIZE:
+      attributes:
+        id: DRV_USART_BUFFER_POOL_SIZE
+        label: Buffer Pool Size
+      type: Integer
+    DRV_USART_COMMON_MODE:
+      attributes:
+        id: DRV_USART_COMMON_MODE
+        label: Driver Mode
+      type: Combo
+  userData: {}
