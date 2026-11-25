@@ -1,0 +1,36 @@
+configVersion: 1.0.0
+componentName: drv_i2c
+coreVersion: 5.9.0
+device: SAMA7G54
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: drv_i2c
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.17.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: drv_i2c
+          x: '376'
+          y: '173'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    DRV_I2C_MODE:
+      attributes:
+        id: DRV_I2C_MODE
+        label: Driver Mode
+      type: Combo
+  userData: {}
