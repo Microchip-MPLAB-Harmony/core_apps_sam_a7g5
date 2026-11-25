@@ -2,15 +2,15 @@
 
 manifest_file_version: 1.0.0
 project: driver_i2c_async_i2c_eeprom_sam_a7g5_ek
-creation_date: 2025-11-25T11:04:56.742+00:00[UTC]
+creation_date: 2026-11-24T11:34:19.099+05:30[Asia/Calcutta]
 operating_system: Windows 11
 mcc_mode: IDE
-mcc_mode_version: v6.25
+mcc_mode_version: v6.30
 device_name: SAMA7G54
 compiler: XC32 4.60
-mcc_version: 5.6.2
-mcc_core_version: 5.8.2
-content_manager_version: 6.0.2
+mcc_version: 5.7.0
+mcc_core_version: 5.9.0
+content_manager_version: 7.0.0
 is_mcc_offline: false
 is_using_prerelease_versions: false
 mcc_content_registries: https://registry.npmjs.org/

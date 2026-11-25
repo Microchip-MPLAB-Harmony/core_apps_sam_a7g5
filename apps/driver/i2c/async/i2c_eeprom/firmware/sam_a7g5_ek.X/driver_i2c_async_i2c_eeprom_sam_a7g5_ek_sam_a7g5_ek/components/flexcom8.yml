@@ -1,6 +1,6 @@
 configVersion: 1.0.0
 componentName: flexcom8
-coreVersion: 5.8.2
+coreVersion: 5.9.0
 device: SAMA7G54
 library: []
 dependency:
@@ -8,18 +8,6 @@ dependency:
   name: flexcom8
   type: module
   version: ''
-- dependencyPackage: ''
-  name: CMSIS_5
-  type: package
-  version: 5.9.0
-- dependencyPackage: ''
-  name: bsp
-  type: package
-  version: v3.23.0
-- dependencyPackage: ''
-  name: core
-  type: package
-  version: v3.15.5
 - dependencyPackage: ''
   name: csp
   type: package
