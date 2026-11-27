@@ -37,7 +37,18 @@ data:
         type: DirectCapability
       type: Attachments
     type: tc0
-  elementPosition: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: tc0
+          x: '114'
+          y: '112'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
   symbols:
     CALLBACK_API_NAME:
       attributes:
