@@ -1,13 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <configurationDescriptor version="65">
   <logicalFolder name="root" displayName="root" projectFiles="true">
-    <logicalFolder name="HeaderFiles"
-                   displayName="Header Files"
-                   projectFiles="true">
+    <logicalFolder name="HeaderFiles" displayName="Header Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_a7g5_curiosity_pro"
-                       displayName="sam_a7g5_curiosity_pro"
-                       projectFiles="true">
+        <logicalFolder name="sam_a7g5_curiosity_pro" displayName="sam_a7g5_curiosity_pro" projectFiles="true">
           <logicalFolder name="bsp" displayName="bsp" projectFiles="true">
             <itemPath>../src/config/sam_a7g5_curiosity_pro/bsp/bsp.h</itemPath>
           </logicalFolder>
@@ -29,9 +25,7 @@
                 <itemPath>../src/config/sam_a7g5_curiosity_pro/peripheral/flexcom/usart/plib_flexcom_usart_local.h</itemPath>
               </logicalFolder>
             </logicalFolder>
-            <logicalFolder name="generic_timer"
-                           displayName="generic_timer"
-                           projectFiles="true">
+            <logicalFolder name="generic_timer" displayName="generic_timer" projectFiles="true">
               <itemPath>../src/config/sam_a7g5_curiosity_pro/peripheral/generic_timer/plib_generic_timer.h</itemPath>
             </logicalFolder>
             <logicalFolder name="gic" displayName="gic" projectFiles="true">
@@ -103,22 +97,7 @@
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="packs" displayName="packs" projectFiles="true">
-        <logicalFolder name="CMSIS" displayName="CMSIS" projectFiles="true">
-          <logicalFolder name="CMSIS" displayName="CMSIS" projectFiles="true">
-            <logicalFolder name="Core_A" displayName="Core_A" projectFiles="true">
-              <logicalFolder name="Include" displayName="Include" projectFiles="true">
-                <itemPath>../src/packs/CMSIS/CMSIS/Core_A/Include/cmsis_compiler.h</itemPath>
-                <itemPath>../src/packs/CMSIS/CMSIS/Core_A/Include/cmsis_gcc.h</itemPath>
-                <itemPath>../src/packs/CMSIS/CMSIS/Core_A/Include/cmsis_iccarm.h</itemPath>
-                <itemPath>../src/packs/CMSIS/CMSIS/Core_A/Include/cmsis_cp15.h</itemPath>
-                <itemPath>../src/packs/CMSIS/CMSIS/Core_A/Include/core_ca.h</itemPath>
-              </logicalFolder>
-            </logicalFolder>
-          </logicalFolder>
-        </logicalFolder>
-        <logicalFolder name="SAMA7G54_DFP"
-                       displayName="SAMA7G54_DFP"
-                       projectFiles="true">
+        <logicalFolder name="SAMA7G54_DFP" displayName="SAMA7G54_DFP" projectFiles="true">
           <logicalFolder name="component" displayName="component" projectFiles="true">
             <itemPath>../src/packs/SAMA7G54_DFP/component/acc.h</itemPath>
             <itemPath>../src/packs/SAMA7G54_DFP/component/adc.h</itemPath>
@@ -282,54 +261,58 @@
           </logicalFolder>
           <itemPath>../src/packs/SAMA7G54_DFP/sama7g54.h</itemPath>
         </logicalFolder>
+        <logicalFolder name="CMSIS" displayName="CMSIS" projectFiles="true">
+          <logicalFolder name="CMSIS" displayName="CMSIS" projectFiles="true">
+            <logicalFolder name="Core" displayName="Core" projectFiles="true">
+              <logicalFolder name="Include" displayName="Include" projectFiles="true">
+                <logicalFolder name="a-profile" displayName="a-profile" projectFiles="true">
+                  <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/a-profile/cmsis_cp15.h</itemPath>
+                  <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/a-profile/cmsis_gcc_a.h</itemPath>
+                  <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/a-profile/cmsis_iccarm_a.h</itemPath>
+                </logicalFolder>
+                <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/cmsis_iccarm.h</itemPath>
+                <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/cmsis_gcc.h</itemPath>
+                <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/core_ca.h</itemPath>
+                <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/cmsis_compiler.h</itemPath>
+                <itemPath>../src/packs/CMSIS/CMSIS/Core/Include/cmsis_version.h</itemPath>
+              </logicalFolder>
+            </logicalFolder>
+          </logicalFolder>
+        </logicalFolder>
       </logicalFolder>
       <itemPath>../src/task1.h</itemPath>
       <itemPath>../src/task2.h</itemPath>
       <itemPath>../src/task3.h</itemPath>
       <itemPath>../src/task4.h</itemPath>
     </logicalFolder>
-    <logicalFolder name="ExternalFiles"
-                   displayName="Important Files"
-                   projectFiles="true">
-      <logicalFolder name="basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro"
-                     displayName="basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro"
-                     projectFiles="true">
+    <logicalFolder name="ExternalFiles" displayName="Important Files" projectFiles="true">
+      <logicalFolder name="basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro" displayName="basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro" projectFiles="true">
+        <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/mcc-config.mc4</itemPath>
         <logicalFolder name="components" displayName="components" projectFiles="true">
-          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/dfp.yml</itemPath>
-          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/core.yml</itemPath>
-          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/cmsis.yml</itemPath>
-          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/FreeRTOS.yml</itemPath>
-          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/flexcom3.yml</itemPath>
           <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/BSP_SAM_A7G5_Curiosity_Pro.yml</itemPath>
+          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/cmsis.yml</itemPath>
+          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/core.yml</itemPath>
+          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/dfp.yml</itemPath>
+          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/flexcom3.yml</itemPath>
+          <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/FreeRTOS.yml</itemPath>
           <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/components/HarmonyCore.yml</itemPath>
         </logicalFolder>
-        <itemPath>basic_freertos_sam_a7g5_curiosity_pro_sam_a7g5_curiosity_pro/mcc-config.mc4</itemPath>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
       <itemPath>../src/config/sam_a7g5_curiosity_pro/pin_configurations.csv</itemPath>
     </logicalFolder>
-    <logicalFolder name="LibraryFiles"
-                   displayName="LibraryFiles"
-                   projectFiles="true">
+    <logicalFolder name="LibraryFiles" displayName="LibraryFiles" projectFiles="true">
     </logicalFolder>
-    <logicalFolder name="LinkerScript"
-                   displayName="Linker Files"
-                   projectFiles="true">
+    <logicalFolder name="LinkerScript" displayName="Linker Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_a7g5_curiosity_pro"
-                       displayName="sam_a7g5_curiosity_pro"
-                       projectFiles="true">
+        <logicalFolder name="sam_a7g5_curiosity_pro" displayName="sam_a7g5_curiosity_pro" projectFiles="true">
           <itemPath>../src/config/sam_a7g5_curiosity_pro/ddr.ld</itemPath>
         </logicalFolder>
       </logicalFolder>
     </logicalFolder>
-    <logicalFolder name="SourceFiles"
-                   displayName="Source Files"
-                   projectFiles="true">
+    <logicalFolder name="SourceFiles" displayName="Source Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_a7g5_curiosity_pro"
-                       displayName="sam_a7g5_curiosity_pro"
-                       projectFiles="true">
+        <logicalFolder name="sam_a7g5_curiosity_pro" displayName="sam_a7g5_curiosity_pro" projectFiles="true">
           <logicalFolder name="bsp" displayName="bsp" projectFiles="true">
             <itemPath>../src/config/sam_a7g5_curiosity_pro/bsp/bsp.c</itemPath>
           </logicalFolder>
@@ -348,9 +331,7 @@
                 <itemPath>../src/config/sam_a7g5_curiosity_pro/peripheral/flexcom/usart/plib_flexcom3_usart.c</itemPath>
               </logicalFolder>
             </logicalFolder>
-            <logicalFolder name="generic_timer"
-                           displayName="generic_timer"
-                           projectFiles="true">
+            <logicalFolder name="generic_timer" displayName="generic_timer" projectFiles="true">
               <itemPath>../src/config/sam_a7g5_curiosity_pro/peripheral/generic_timer/plib_generic_timer.c</itemPath>
             </logicalFolder>
             <logicalFolder name="gic" displayName="gic" projectFiles="true">
@@ -420,22 +401,21 @@
       <toolsSet>
         <developmentServer>localhost</developmentServer>
         <targetDevice>SAMA7G54</targetDevice>
-        <targetHeader></targetHeader>
-        <targetPluginBoard></targetPluginBoard>
+        <targetHeader/>
+        <targetPluginBoard/>
         <platformTool>j32</platformTool>
         <languageToolchain>XC32</languageToolchain>
         <languageToolchainVersion>6.00</languageToolchainVersion>
         <platform>3</platform>
       </toolsSet>
       <packs>
-        <pack name="SAMA7G5_DFP" vendor="Microchip" version="1.16.352"/>
+        <pack name="SAMA7G5_DFP" vendor="Microchip" version="1.8.235"/>
       </packs>
       <ScriptingSettings>
         <ScriptingSetting key="boot.load_adr" value=""/>
         <ScriptingSetting key="boot.use" value="true"/>
         <ScriptingSetting key="boot.entry_adr" value=""/>
-        <ScriptingSetting key="boot.path"
-                          value="${ProjectDir}\..\..\..\..\..\..\deps\at91bootstrap_binaries\sam_a7g5_cpro_binaries\at91bootstrap.elf"/>
+        <ScriptingSetting key="boot.path" value="${ProjectDir}\..\..\..\..\..\..\deps\at91bootstrap_binaries\sam_a7g5_cpro_binaries\at91bootstrap.elf"/>
         <ScriptingSetting key="boot.prj" value=""/>
       </ScriptingSettings>
       <compileType>
@@ -448,7 +428,7 @@
         <loading>
           <useAlternateLoadableFile>false</useAlternateLoadableFile>
           <parseOnProdLoad>false</parseOnProdLoad>
-          <alternateLoadableFile></alternateLoadableFile>
+          <alternateLoadableFile/>
         </loading>
         <subordinates>
         </subordinates>
@@ -456,9 +436,9 @@
       <makeCustomizationType>
         <makeCustomizationPreStepEnabled>false</makeCustomizationPreStepEnabled>
         <makeUseCleanTarget>false</makeUseCleanTarget>
-        <makeCustomizationPreStep></makeCustomizationPreStep>
+        <makeCustomizationPreStep/>
         <makeCustomizationPostStepEnabled>false</makeCustomizationPostStepEnabled>
-        <makeCustomizationPostStep></makeCustomizationPostStep>
+        <makeCustomizationPostStep/>
         <makeCustomizationPutChecksumInUserID>false</makeCustomizationPutChecksumInUserID>
         <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
         <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
@@ -479,8 +459,7 @@
         <property key="enable-unroll-loops" value="false"/>
         <property key="exclude-floating-point" value="false"/>
         <property key="expand-pragma-config" value="false"/>
-        <property key="extra-include-directories"
-                  value="../src;../src/config/sam_a7g5_curiosity_pro;../src/packs/CMSIS/;../src/packs/CMSIS/CMSIS/Core/Include;../src/packs/CMSIS/CMSIS/Core_A/Include;../src/packs/SAMA7G54_DFP;../src/third_party/rtos/FreeRTOS/Source/include;../src/third_party/rtos/FreeRTOS/Source/portable/XC32/SAM/CA7"/>
+        <property key="extra-include-directories" value="../src;../src/config/sam_a7g5_curiosity_pro;../src/packs/CMSIS/;../src/packs/CMSIS/CMSIS/Core/Include;../src/packs/CMSIS/CMSIS/Core_A/Include;../src/packs/SAMA7G54_DFP;../src/third_party/rtos/FreeRTOS/Source/include;../src/third_party/rtos/FreeRTOS/Source/portable/XC32/SAM/CA7"/>
         <property key="generate-16-bit-code" value="false"/>
         <property key="generate-micro-compressed-code" value="false"/>
         <property key="isolate-each-function" value="true"/>
@@ -598,8 +577,7 @@
         <property key="enable-unroll-loops" value="false"/>
         <property key="exceptions" value="true"/>
         <property key="exclude-floating-point" value="false"/>
-        <property key="extra-include-directories"
-                  value="../src;../src/config/sam_a7g5_curiosity_pro;../src/packs/CMSIS/;../src/packs/CMSIS/CMSIS/Core/Include;../src/packs/CMSIS/CMSIS/Core_A/Include;../src/packs/SAMA7G54_DFP;../src/third_party/rtos/FreeRTOS/Source/include;../src/third_party/rtos/FreeRTOS/Source/portable/XC32/SAM/CA7"/>
+        <property key="extra-include-directories" value="../src;../src/config/sam_a7g5_curiosity_pro;../src/packs/CMSIS/;../src/packs/CMSIS/CMSIS/Core/Include;../src/packs/CMSIS/CMSIS/Core_A/Include;../src/packs/SAMA7G54_DFP;../src/third_party/rtos/FreeRTOS/Source/include;../src/third_party/rtos/FreeRTOS/Source/portable/XC32/SAM/CA7"/>
         <property key="generate-16-bit-code" value="false"/>
         <property key="generate-micro-compressed-code" value="false"/>
         <property key="isolate-each-function" value="true"/>
@@ -656,15 +634,13 @@
         <property key="memories.eeprom" value="true"/>
         <property key="memories.id" value="true"/>
         <property key="memories.instruction.ram" value="true"/>
-        <property key="memories.instruction.ram.ranges"
-                  value="${memories.instruction.ram.ranges.default}"/>
+        <property key="memories.instruction.ram.ranges" value="${memories.instruction.ram.ranges.default}"/>
         <property key="memories.programmemory" value="true"/>
         <property key="memories.programmemory.ranges" value="0x51000-0xe8c17fff"/>
         <property key="programoptions.eraseb4program" value="false"/>
         <property key="programoptions.preservebootflash" value="false"/>
         <property key="programoptions.preserveprogrammemory" value="false"/>
-        <property key="programoptions.preserveprogrammemory.ranges"
-                  value="0x51000-0xe8c17fff"/>
+        <property key="programoptions.preserveprogrammemory.ranges" value="0x51000-0xe8c17fff"/>
         <property key="programoptions.resetafterprogram" value="true"/>
         <property key="script.has_reset" value="true"/>
         <property key="script.log_level" value="1"/>
@@ -691,15 +667,13 @@
         <property key="memories.eeprom" value="true"/>
         <property key="memories.id" value="true"/>
         <property key="memories.instruction.ram" value="true"/>
-        <property key="memories.instruction.ram.ranges"
-                  value="${memories.instruction.ram.ranges.default}"/>
+        <property key="memories.instruction.ram.ranges" value="${memories.instruction.ram.ranges.default}"/>
         <property key="memories.programmemory" value="true"/>
         <property key="memories.programmemory.ranges" value="0x51000-0xe8c17fff"/>
         <property key="programoptions.eraseb4program" value="false"/>
         <property key="programoptions.preservebootflash" value="false"/>
         <property key="programoptions.preserveprogrammemory" value="false"/>
-        <property key="programoptions.preserveprogrammemory.ranges"
-                  value="0x51000-0xe8c17fff"/>
+        <property key="programoptions.preserveprogrammemory.ranges" value="0x51000-0xe8c17fff"/>
         <property key="programoptions.resetafterprogram" value="true"/>
         <property key="script.has_reset" value="true"/>
         <property key="script.log_level" value="1"/>
