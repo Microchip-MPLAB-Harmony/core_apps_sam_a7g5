@@ -48,8 +48,8 @@
 #include <stdint.h>
 #include <stddef.h>
 #include <stdbool.h>
-#include "peripheral/flexcom/twi/master/plib_flexcom10_twi_master.h"
 #include "driver/at24/drv_at24.h"
+#include "peripheral/flexcom/twi/master/plib_flexcom10_twi_master.h"
 #include "peripheral/dwdt/plib_dwdt.h"
 #include "peripheral/mmu/plib_mmu.h"
 #include "peripheral/clk/plib_clk.h"
