@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: fs_sdmmc_fat_sam_a7g5_curiosity_pro
-creation_date: 2026-11-25T10:52:30.611+05:30[Asia/Calcutta]
+creation_date: 2026-12-02T10:05:38.208+05:30[Asia/Calcutta]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.35
@@ -18,9 +18,9 @@ device_library: {library_class: com.microchip.mcc.harmony.Harmony3Library, name:
   version: Bundled}
 packs: {name: SAMA7G5_DFP, version: 1.8.235}
 modules:
+- {name: CMSIS_6, type: HARMONY, version: v6.3.0}
 - {name: core, type: HARMONY, version: v3.17.1}
-- {name: csp, type: HARMONY, version: v3.26.1}
+- {name: csp, type: HARMONY, version: v3.26.2}
 - {name: filex, type: HARMONY, version: v6.4.0_rel}
-- {name: CMSIS_5, type: HARMONY, version: 5.9.1-dev}
 - {name: littlefs, type: HARMONY, version: v2.9.3}
 - {name: bsp, type: HARMONY, version: v3.26.0}
