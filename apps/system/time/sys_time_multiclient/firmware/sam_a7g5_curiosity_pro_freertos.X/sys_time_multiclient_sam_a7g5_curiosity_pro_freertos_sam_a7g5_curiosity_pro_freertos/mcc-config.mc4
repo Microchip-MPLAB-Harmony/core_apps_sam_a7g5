@@ -31,7 +31,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\ddr.ld
   hash: c6454caab96febd03c6d9b487b502898fc4b492529c39a8441137c7b5feb4118
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\definitions.h
-  hash: f7d4844f1cb01f61086784ffa2ffab4bb73c20cb25c24186a4a56dc696f924dc
+  hash: 3cbf56659c1f02acd53a31f6c1c67ac1d1f627f9bb9044bb5ee9fa978ace27a9
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\device.h
   hash: 1b4084029abb1f9cf33f7d03774f7657bb32af00e54c2054c792e5fbd99469f7
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\device_cache.h
@@ -81,7 +81,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\peripheral\mmu\plib_mmu.h
   hash: 6cd47e9a81702a54bbf922b56e09b165a481d61df9298be2e81611521c6c134c
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\peripheral\pio\plib_pio.c
-  hash: 71631a17afd1d0a4424115a6de59e34637f5df84dce8592a2ccb6883e737df29
+  hash: f5271a49bd7a07574521cbccd1e0c6e54e76fac8f378f76125d7c6f3bc349c7e
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\peripheral\pio\plib_pio.h
   hash: 975ebd53e7f2efe3e862fa048080154e1576a3d0522768c4880b20fa56d16ae0
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\peripheral\tc\plib_tc0.c
@@ -91,7 +91,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\peripheral\tc\plib_tc_common.h
   hash: aa07077b6355fa1dc9e938cb4def1c725bffddf452ffc55e4f982f83d3988a9e
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\pin_configurations.csv
-  hash: aa345c8893d4600c591d527c937f561aa63c1737cda2f970ada23080e10ad383
+  hash: d1c62ba4f9ee09475683f5bb0d4d0bebed3c26a48db85f58601ab88702daf4ac
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\stdio\xc32_monitor.c
   hash: fcdc35f46fd10fbfdb67f3ad770001644ebd64e0b38d4fd8152b785a15733a33
 - file: ..\src\config\sam_a7g5_curiosity_pro_freertos\sys_tasks.h

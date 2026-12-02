@@ -58,10 +58,6 @@
 */
 void PIO_Initialize ( void )
 {
- /* Port A Peripheral function E configuration */
-   PIOA_REGS->PIO_MSKR = 0x800U;
-   PIOA_REGS->PIO_CFGR = 0x5U;
-
 
  /* Port B Pin 15 configuration */
    PIOB_REGS->PIO_MSKR = 0x8000U;

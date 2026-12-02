@@ -194,7 +194,7 @@ data:
       children:
       - children:
         - attributes:
-            value: TC0_TIOA0
+            value: ''
           type: User
         type: Values
       type: String
@@ -205,7 +205,7 @@ data:
       children:
       - children:
         - attributes:
-            value: E
+            value: ''
           type: User
         type: Values
       type: String
@@ -407,7 +407,7 @@ data:
       - children:
         - attributes:
             id: core
-            value: '0x800'
+            value: '0x0'
           type: Dynamic
         type: Values
       type: String

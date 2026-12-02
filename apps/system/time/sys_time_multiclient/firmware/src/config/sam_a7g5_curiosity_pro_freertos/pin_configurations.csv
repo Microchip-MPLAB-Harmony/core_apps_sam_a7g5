@@ -54,7 +54,7 @@ F8,PC13,,Available,In,,,,,,,
 F14,PE1,,Available,In,,,,,,,
 F18,PD21,,Available,In,,,,,,,
 F19,PB23,,Available,In,,,,,,,
-F20,PA11,,TC0_TIOA0,n/a,n/a,No,Disabled,No,No,Glitch Filter,0
+F20,PA11,,Available,In,,,,,,,
 F21,PB17,,Available,In,,,,,,,
 G1,PC3,,Available,In,,,,,,,
 G2,PC9,,Available,In,,,,,,,
