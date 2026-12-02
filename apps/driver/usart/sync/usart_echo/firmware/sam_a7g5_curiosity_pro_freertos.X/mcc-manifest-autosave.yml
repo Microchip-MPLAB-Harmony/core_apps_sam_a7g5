@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: driver_usart_sync_usart_echo_sam_a7g5_curiosity_pro_freertos
-creation_date: 2026-11-23T10:36:38.991+05:30[Asia/Calcutta]
+creation_date: 2026-12-02T10:08:07.118+05:30[Asia/Calcutta]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.35
@@ -18,8 +18,8 @@ device_library: {library_class: com.microchip.mcc.harmony.Harmony3Library, name:
   version: Bundled}
 packs: {name: SAMA7G5_DFP, version: 1.8.235}
 modules:
+- {name: CMSIS_6, type: HARMONY, version: v6.3.0}
 - {name: core, type: HARMONY, version: v3.17.1}
-- {name: csp, type: HARMONY, version: v3.26.1}
-- {name: CMSIS_5, type: HARMONY, version: 5.9.1-dev}
+- {name: csp, type: HARMONY, version: v3.26.2}
 - {name: FreeRTOS-Kernel, type: HARMONY, version: V11.1.0}
 - {name: bsp, type: HARMONY, version: v3.26.0}
