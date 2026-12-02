@@ -27,7 +27,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_a7g5_curiosity_pro\ddr.ld
   hash: c6454caab96febd03c6d9b487b502898fc4b492529c39a8441137c7b5feb4118
 - file: ..\src\config\sam_a7g5_curiosity_pro\definitions.h
-  hash: dbbe20a2e26805b7eedee478380f17066b9b0195bb6c7d124b3484201dfce69a
+  hash: ec0427f43917891e3e5c8efa6e91e177dac6dc4ffadd4c4ed14d3ec872cd0aa7
 - file: ..\src\config\sam_a7g5_curiosity_pro\device.h
   hash: 1b4084029abb1f9cf33f7d03774f7657bb32af00e54c2054c792e5fbd99469f7
 - file: ..\src\config\sam_a7g5_curiosity_pro\device_cache.h
@@ -115,16 +115,22 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_a7g5_curiosity_pro\user.h
   hash: 451e0878e9fcf6cf9fab046c1452ea662757988346c7f39e6bc98478ca25f995
 - file: ..\src\main.c
-- file: ..\src\packs\CMSIS\CMSIS\Core_A\Include\cmsis_compiler.h
-  hash: 5f314774edbd044865df8c2c2c98242bfa8ee8e671559b110d1e139776f45b7f
-- file: ..\src\packs\CMSIS\CMSIS\Core_A\Include\cmsis_cp15.h
-  hash: 5d0183058de6b2245dc949f13bb736cd1e8fe154fa76b643f9fb8947c1b3ee04
-- file: ..\src\packs\CMSIS\CMSIS\Core_A\Include\cmsis_gcc.h
-  hash: 2a47e8836d3e5dc5a02866021af0271a3cb7ae53ca9cd847ac90d3a5e4a3dc20
-- file: ..\src\packs\CMSIS\CMSIS\Core_A\Include\cmsis_iccarm.h
-  hash: aede1a5428f7b7f4de414f596a2b2b8b1e38a94b7f9762a094ea6d88a7ea5729
-- file: ..\src\packs\CMSIS\CMSIS\Core_A\Include\core_ca.h
-  hash: ba65df987ecd6e3692f49eda2a6be74d4e1f0a9a3595e7c15c9812c360591f85
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\a-profile\cmsis_cp15.h
+  hash: f1f04e48aac3e2297f4ea7fd4c77a1b99f98426bc086ac1deeb7051cbd2b0b62
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\a-profile\cmsis_gcc_a.h
+  hash: d4e65ea1cfbf2bb6801a8a597b551e8557bcb6c9593549efb7d7dfa725bf2ec4
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\a-profile\cmsis_iccarm_a.h
+  hash: bdfbc72d7d31ccd589b48cd2f247457757441489c3c60dde13cffb8fc8ecfd65
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\cmsis_compiler.h
+  hash: 1c526a918e9ab4754ec46ffce43b671e99acab15e7680beeb7ed9e95a5e1de59
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\cmsis_gcc.h
+  hash: 9aa83d319c083f88c980e80034c498dd6a80052654cb1719b0c8de7f5273d91b
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\cmsis_iccarm.h
+  hash: c9fa727161bcede2779c7221f5909dcd9fd36f0acd7baa3aaaa36482f46c9805
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\cmsis_version.h
+  hash: 2604dabf484bb5df3d76b77bc6da12094238994dfc03827a6e97ec7fe8cf0328
+- file: ..\src\packs\CMSIS\CMSIS\Core\Include\core_ca.h
+  hash: bf7f4498eec0971c7a73bc0fe2d9c9daf7c160818cab8a0620120b8ae2b96d10
 - file: ..\src\packs\SAMA7G54_DFP\component\acc.h
   hash: 2fb57ffc3fe988abde27a3a7dc5149cf432954b28083337cc8623664fa91736c
 - file: ..\src\packs\SAMA7G54_DFP\component\adc.h
