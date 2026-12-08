@@ -3,6 +3,32 @@
 
 # Microchip MPLAB® Harmony 3 Release Notes
 
+## Harmony 3 driver and system service application examples for SAMA7G5 family v3.4.0
+
+### Development kit and demo application support
+
+Following table provides number of driver and system service examples available for different development kits.
+
+| Development Kits  | MPLAB X applications |
+|:-----------------:|:-------------------:|
+| [SAMA7G54 Evaluation Kit](https://www.microchip.com/en-us/development-tool/EV21H18A) | 11 |
+| [SAMA7G54 Curiosity Pro Board]() | 11 |
+
+### New Features
+
+- Added example applications for SAMA7G54 Curiosity Pro Board
+
+### Known Issues
+
+- None
+
+### Development Tools
+
+- [MPLAB® X IDE 6.35](https://www.microchip.com/mplab/mplab-x-ide)
+- MPLAB® X IDE plug-ins:
+  - MPLAB® Code Configurator (MCC) 5.7.0
+- [MPLAB® XC32 C/C++ Compiler 6.00](https://www.microchip.com/mplab/compilers)
+
 ## Harmony 3 driver and system service application examples for SAMA7G5 family v3.3.1
 
 ### Development kit and demo application support
